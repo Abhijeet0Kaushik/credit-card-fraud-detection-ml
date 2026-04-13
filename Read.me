@@ -1,0 +1,49 @@
+		# Credit Card Fraud Detection using Machine Learning
+
+## Overview
+
+This project focuses on detecting fraudulent credit card transactions using machine learning techniques on a highly imbalanced dataset.
+
+## Dataset
+
+* 284,807 transactions
+* Only 0.17% fraud (severe class imbalance)
+* Features: 28 PCA-transformed + Time + Amount
+
+## Models Used
+
+* Logistic Regression
+* Decision Tree
+* Random Forest
+* Artificial Neural Network (MLPClassifier)
+
+## Key Results
+
+* ANN achieved the highest AUC-ROC (~0.983)
+* Random Forest provided strong balanced performance
+* Logistic Regression had high recall but poor precision
+
+## Key Learnings
+
+* Accuracy is misleading in imbalanced datasets
+* Precision-Recall tradeoff is critical
+* AUC-ROC is the most reliable metric
+
+## Technologies
+
+* Python
+* Pandas, NumPy
+* Scikit-learn
+* Matplotlib, Seaborn
+
+## How to Run
+
+1. Install requirements:
+   pip install -r requirements.txt
+
+2. Run the notebook:
+   creditcard_fraud_detection.ipynb
+
+## Author
+
+Abhijeet Kaushik
